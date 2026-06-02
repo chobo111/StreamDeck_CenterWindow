@@ -1,0 +1,11 @@
+{
+  "Name": "Center Window",
+  "Description": "Centers windows on the screen.",
+  "Category": "Center Window",
+  "Actions": {
+    "com.chobo.centerwindow.action": {
+      "Name": "Center Window",
+      "Tooltip": "Centers the active window(s)"
+    }
+  }
+}

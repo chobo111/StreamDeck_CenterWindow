@@ -1,0 +1,38 @@
+{
+  "Actions": [
+    {
+      "Icon": "icon",
+      "Name": "Center Window",
+      "PropertyInspectorPath": "pi.html",
+      "States": [
+        {
+          "Image": "icon",
+          "TitleAlignment": "middle"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "Tooltip": "Centers the window(s)",
+      "UUID": "com.chobo.centerwindow.action"
+    }
+  ],
+  "Author": "Chobo",
+  "CodePath": "center-window.exe",
+  "CodePathWin": "center-window.exe",
+  "Description": "Centers windows on the screen.",
+  "Icon": "icon",
+  "Name": "Center Window",
+  "UUID": "com.chobo.centerwindow",
+  "Category": "Center Window",
+  "CategoryIcon": "icon",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.9"
+  },
+  "Version": "1.0.0.0"
+}

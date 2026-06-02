@@ -1,0 +1,11 @@
+{
+  "Name": "Center Window",
+  "Description": "화면의 창들을 중앙으로 정렬합니다.",
+  "Category": "Center Window",
+  "Actions": {
+    "com.chobo.centerwindow.action": {
+      "Name": "Center Window",
+      "Tooltip": "창을 화면 정중앙으로 이동시킵니다."
+    }
+  }
+}
